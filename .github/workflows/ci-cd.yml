@@ -52,7 +52,7 @@ jobs:
 
       - name: Сохранение отчёта о тестах
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: test-results-${{ matrix.python-version }}
           path: test-results.xml
